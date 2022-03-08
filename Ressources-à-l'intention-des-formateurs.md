@@ -48,14 +48,36 @@ Cette page est directement accessible via l'URL https://www.sspcloud.fr/formatio
 Choisir la formation correspondante et cliquer sur 'lire' pour accéder à la dernière version du support de formation officiel, 
 
 
+## A la fin de la formation
 
-## à la fin de la formation
+- Les stagiaires peuvent exporter leurs travaux depuis Rstudio :  
+![image](https://user-images.githubusercontent.com/37416795/157263926-0826dc57-ad35-4416-959c-2cdf182be7f3.png)
 
-- vous pouvez exporter vos travaux depuis Rstudio, demandez au formateur comment !
 
-- Marc, Frédéric, l'Insee, et l'environnement vous remercie de supprimer votre service lorsque la formation est terminée. **Ne le faites pas avant la fin de la formation, vos travaux seraient perdus**
-
-- Merci à vous d'avoir lu ce tutoriel jusqu'au bout, bonne formation ;-)
+- Il est demandé de supprimer les services lorsque la formation est terminée. **Ne le faites pas avant la fin de la formation, vos travaux seraient perdus**
 
 
 # Contribuer au maintien et à la mise à jours des supports
+Les supports de formation du parcours-r sont élaborés et partagés grâce à la forge github. Pour intervenir sur cette plateforme, il vous est nécessaire de créer un compte.
+
+## Ouvrir un ticket
+Après vous être connecté.e, vous pouvez signaler un passage à mettre à jour en ouvrant un ticket (=issue) dans le projet du module concerné. Il vous est demandé y d'exposer le problème et pourquoi pas de proposer une solution.  
+
+![image](https://user-images.githubusercontent.com/37416795/157265720-fd9c2175-6db6-4eb5-bb95-32c731936daa.png)
+
+
+Le groupe de référents R procédera à la mise à jour et le support sera automatiquement mis à jour lorsque les corrections auront été versées sur la branche principale (main).
+
+
+## Proposer une rédaction via une demande de fusion (merge request ou MR)
+
+### A partir d'un support 
+Les formateurs qui ont complétement adapté le support pour leur propres besoins peuvent préférer signaler leurs modifications en une seule opération. 
+Pour cela, il faut déposer votre book corrigé sur votre espace github personnel et effectuer une demande de fusion vers le repo officiel du module sur le compte github MTES-MCT.
+TODO : pousser son code sur github
+TODO : demander une fusion d'un repertoire vers un autre
+
+### Modifier les Rmd grâce à l'édition en ligne
+
+## Contribuer à la rédaction et à la mise à jour des supports en devenant membre du G2R.
+Si vous le souhaitez, le G2R recrute.
