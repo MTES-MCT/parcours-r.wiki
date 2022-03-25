@@ -2,7 +2,7 @@ Pour disposer d'une configuration R sur un PC du ministère, il recommandé de s
 - installer le langage et le logiciel R, 
 - installer RStudio, l'environnement d'utilisation de R, 
 - paramétrer le proxy et l'encodage, 
-- installer les packages les plus courant,   
+- installer les packages les plus courants,   
 - enjoy ! 🚀 
 
 # Installation de R 
