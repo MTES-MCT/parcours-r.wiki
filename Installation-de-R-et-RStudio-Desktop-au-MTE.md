@@ -33,8 +33,11 @@ Pour accéder aux ressources web avec R, comme les packages, les fonds de carte,
 http_proxy=URL_du_proxy
 https_proxy=URL_du_proxy
 ```
-Il vous faudra demander à votre service informatique l'url de votre proxy. 
-Par exemple en DREAL : `http_proxy=http://pfrie-std.proxy.e2.rie.gouv.fr:8080`.
+Pour obtenir l'url de votre proxy, utiliser la commande
+
+```
+curl::ie_get_proxy_for_url()
+```
 
 
 ## Personnaliser l'encodage
