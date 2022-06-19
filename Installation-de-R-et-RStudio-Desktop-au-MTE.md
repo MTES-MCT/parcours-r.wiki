@@ -38,6 +38,33 @@ Pour obtenir l'url de votre proxy, utiliser la commande
 ```
 curl::ie_get_proxy_for_url()
 ```
+### Package utile `configproxyr`
+
+Ce package package permet de passer d'un environnement de travail avec ou sans proxy (en télétravail par exemple).
+https://gitlab.com/dreal-datalab/configproxyr/
+
+#### Installation
+
+``` r
+# install.packages("remotes")
+remotes::install_gitlab("dreal-datalab/configproxyr")
+```
+
+#### Usage
+
+`{configproxyr}` contient les fonctions suivantes :
+
+-   `check_proxy()` vous informe de la configuration de votre proxy dans
+    les fichiers `.Renviron`, `.gitconfig` et `.ssh/config`.
+
+-   `activate_proxy()` active le proxy dans les fichiers `.Renviron`,
+    `.gitconfig` et `.ssh/config`.
+
+-   `deactivate_proxy()` désactive le proxy dans les fichiers
+    `.Renviron`, `.gitconfig` et `.ssh/config`.
+
+-   `explain_proxy()` explique les étapes de configuration du proxy
+
 
 
 ## Personnaliser l'encodage
@@ -48,7 +75,7 @@ Afin de pouvoir aisément partager des scripts avec d’autres personnes utilisa
 Comme beaucoup de logiciels open source, R est modulaire. C'est à dire qu'on peut augmenter ses fonctionnalités en installant de nouvelles bibliothèques de fonctions, autrement dénommées packages.
 Nulle question ici pour l'instant de tenir une liste des packages les plus utilisés au ministère.
 Nous indiquerons juste qu'installer les packages du tidyverse et la librairie {sf} spécifiques pour les objets géographiques est incontournable. 
-```
+```r
 install.packages("tidyverse") 
 install.packages("sf")
 ``` 
@@ -56,7 +83,8 @@ Une liste de packages spécifiques aux francophones est tenue à jour ici :
 https://frrrenchies.github.io/frrrenchies/
 
 Un manière d'installer rapidement de nombreux packages de base est d'en installer quelques-uns qui présentent de nombreuses dépendances, comme [{propre.rpls}](https://rdes_dreal.gitlab.io/propre.rpls/index.html), qui fournira un environnement complet pour le traitement de données statistiques et leur valorisation au format HTML :
-```
+
+```r
 # install.packages("remotes")
 remotes::install_gitlab("rdes_dreal/propre.rpls")
 ```
