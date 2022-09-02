@@ -49,4 +49,5 @@ cat(a, sep = '\n')
 
 ## Exercices
 
+cf vignette [savoirfR](https://mtes-mct.github.io/savoirfR/articles/how_to_dev.html)
 
