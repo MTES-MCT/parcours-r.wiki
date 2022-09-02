@@ -46,3 +46,7 @@ cat(text = stringi::stri_read_lines("https://raw.githubusercontent.com/MTES-MCT/
 a <-  knitr::knit_child(text = stringi::stri_read_lines("https://raw.githubusercontent.com/MTES-MCT/parcours-r/master/parties_communes/savoir_faire.Rmd", encoding = "UTF-8"), quiet = TRUE)
 cat(a, sep = '\n')
 ```
+
+## Exercices
+
+
