@@ -11,7 +11,8 @@ Pour nous éviter de fastidieux copier coller et surtout éviter d'avoir des sup
 Le projet présent github parcours-r comprend les 4 paragraphes communs au différents modules : 
 https://github.com/MTES-MCT/parcours-r/tree/master/parties_communes. 
 
-On les incorpore aux supports de formations avec la fonction `cat()` et `stringi::stri_read_lines()`.
+On les incorpore aux supports de formations avec la fonction `cat()` et `stringi::stri_read_lines()`. Dans un chunk, utiliser les options 
+`{r collecte prez ref, warning=FALSE, echo=FALSE, results='asis'}`
 
 Voici 4 exemples issus du M1. 
 
