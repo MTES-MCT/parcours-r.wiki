@@ -43,7 +43,7 @@ Pour se faire, lancer dans la console Rstudio :
 `file.edit("~/.Renviron")`
 
 Puis ajouter les lignes (exemple avec la version 4.2 de RTools):
-* Si Rtools est installé sous `C:`
+* Si Rtools est installé sous `C:\rtools42`
 
 ```ini
 RTOOLS_HOME="C:\rtools42"
