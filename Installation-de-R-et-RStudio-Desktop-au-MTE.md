@@ -30,7 +30,10 @@ Passer à la partie [Ajout de la variable RTOOLS_HOME](#ajout-de-la-variable-rto
 
 ## Sans les droits d'administrateur
 Pour installer RTools, il est préférable de l'installer dans le dossier : `C:\Users\<UTILISATEUR>\AppData\Local\Programs`
-Décocher l'ensemble des options par défaut, notamment les options qui écrivent dans le registre. Passer à la partie [Ajout de la variable RTOOLS_HOME](#ajout-de-la-variable-rtools_home)
+
+Décocher l'ensemble des options par défaut, notamment les options qui écrivent dans le registre. 
+
+Passer à la partie [Ajout de la variable RTOOLS_HOME](#ajout-de-la-variable-rtools_home)
 
 ## Ajout de la variable RTOOLS_HOME
 Il faut ajouter la variable `RTOOLS_HOME` dans le fichier `.Renviron` pour indiquer à `R` où est installé `Rtools`.
