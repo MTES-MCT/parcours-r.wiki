@@ -21,6 +21,40 @@ L'utilisation de RStudio est particulièrement recommandée pour favoriser le pa
 RStudio est téléchargeable depuis https://www.rstudio.com/products/rstudio/download/#download.  
 Choisissez la dernière version stable de RStudio Desktop (version open source et individuelle du produit) et suivez les instructions du programme d’installation.
 
+# Installation de RTools
+RTools est nécessaire pour compiler sous Windows les packages disponibles uniquement sous forme de source. Pour l'installer, il faut installer la version de RTools correspondante à la version de R : [https://cran.r-project.org/bin/windows/Rtools/](https://cran.r-project.org/bin/windows/Rtools/).
+
+## Avec les droits d'administrateur
+Habituellement, RTools est installé dans le dossier `C:\rtoolsXX` où `XX` correspond à la version de RTools. Il faut laisser les options par défaut.
+Passer à la partie [Ajout de la variable RTOOLS_HOME](#ajout-de-la-variable-rtools_home)
+
+## Sans les droits d'administrateur
+Pour installer RTools, il est préférable de l'installer dans le dossier : `C:\Users\<UTILISATEUR>\AppData\Local\Programs`
+Décocher l'ensemble des options par défaut, notamment les options qui écrivent dans le registre. Passer à la partie [Ajout de la variable RTOOLS_HOME](#ajout-de-la-variable-rtools_home)
+
+## Ajout de la variable RTOOLS_HOME
+Il faut ajouter la variable `RTOOLS_HOME` dans le fichier `.Renviron` pour indiquer à `R` où est installé `Rtools`.
+
+Pour se faire, lancer dans la console Rstudio : 
+
+`file.edit("~/.Renviron")`
+
+Puis ajouter les lignes (exemple avec la version 4.2 de RTools):
+* Si Rtools est installé sous `C:`
+
+```ini
+RTOOLS_HOME="C:\rtools42"
+PATH="${RTOOLS_HOME}\usr\bin;${RTOOLS_HOME}\mingw64\bin;${PATH}"
+```
+* Si Rtools est installé sous `C:\Users\<UTILISATEUR>\AppData\Local\Programs\rtools42`
+
+```ini
+USER="UTILISATEUR"
+RTOOLS_HOME="C:\Users\${USER}\AppData\Local\Programs\rtools42"
+PATH="${RTOOLS_HOME}\usr\bin;${RTOOLS_HOME}\mingw64\bin;${PATH}"
+```
+Enfin sauvegarder le fichier `.Renviron`et redémarrer RStudio pour prendre en compte les changements
+
 # Personnaliser la configuration de RStudio
 ## Configuration du proxy
 Pour accéder aux ressources web avec R, comme les packages, les fonds de carte, il est nécessaire de lui déclarer le proxy à travers lequel nos PC accèdent à internet. Pour cela, deux manière de faire : 
