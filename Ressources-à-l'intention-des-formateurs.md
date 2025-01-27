@@ -2,10 +2,11 @@
 # Utilisation de `{savoirfR}`
 
 Le packages `{savoirfR}` a été développé et est maintenu par le groupe des référents R du ministère.  
-Il comprend à l'heure actuelle les exercices de trois modules de formation du parcours-r : 
+Il comprend à l'heure actuelle les exercices de quatre modules de formation du parcours-r : 
 - module 1 : « Socle : Premier programme en R », 
 - module 2 : « Socle : Préparation des données »,
-- module 5 : « Datavisualisation : produire des graphiques, des cartes et des tableaux ».
+- module 5 : « Datavisualisation : produire des graphiques, des cartes et des tableaux »,
+- Module 7 : « Analyse spatiale ».
 
 Il permet aux stagiaires de créer un projet RStudio dans lequel ils retrouveront les exercices présentés dans le support de cours, avec les données, les énoncés et les corrections directement accessibles.
 
