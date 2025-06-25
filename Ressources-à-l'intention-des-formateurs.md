@@ -131,5 +131,5 @@ Après examen, le groupe de référents R procédera à leur intégration et le 
 ## Contribuer à la rédaction et à la mise à jour des supports en devenant membre du G2R.
 Si vous le souhaitez, le groupe des référents R du ministère (G2R) recrute !
 Si vous êtes parvenus à faire une demande de fusion de votre version du support selon la méthode 3, ne vous posez pas de questions, vous avez tout à fait le niveau !  
-Signalez-vous sur le canal Ariane des formateurs R du ministère pour que notre gentil animateur vous intègre dans sa liste de personnes à convier aux réunions du groupe.  
-Il vous faudra également demander à intégrer les développeurs github du ministère pour pouvoir ensuite rejoindre la team parcours-r.  
+Signalez-vous sur le canal Tchap des formateurs R du ministère pour que notre gentil animateur vous intègre dans sa liste de personnes à convier aux réunions du groupe.  
+Il vous faudra également demander à intégrer le groupe des développeurs github du pôle ministériel pour pouvoir ensuite rejoindre la team parcours-r.  
