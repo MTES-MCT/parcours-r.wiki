@@ -6,7 +6,8 @@ Il comprend à l'heure actuelle les exercices de quatre modules de formation du 
 - module 1 : « Socle : Premier programme en R », 
 - module 2 : « Socle : Préparation des données »,
 - module 5 : « Datavisualisation : produire des graphiques, des cartes et des tableaux »,
-- Module 7 : « Analyse spatiale ».
+- module 6 : « Publications reproductibles avec RMarkdown », 
+- Module 7 : « Analyses spatiales ».
 
 Il permet aux stagiaires de créer un projet RStudio dans lequel ils retrouveront les exercices présentés dans le support de cours, avec les données, les énoncés et les corrections directement accessibles.
 
